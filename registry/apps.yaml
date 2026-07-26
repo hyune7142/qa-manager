@@ -1,0 +1,16 @@
+# QA 대상 앱 목록. 여기에 테스트할 사이트를 추가하세요.
+#
+# name: 프로젝트 별칭 (한글/영문 자유)
+# base_url: 접속 주소 (staging 또는 dev 환경 권장)
+# login: 로그인 필요하면 작성 (없으면 login 블록 통째로 지워도 됨)
+#
+# ⚠️ 여기에 실제 아이디/비밀번호를 적어도 git 에는 올라가지 않습니다.
+#    (/qa-init 이 이 파일을 "수정 무시" 처리하므로 안심하고 편집하세요)
+
+apps:
+  - name: 예시프로젝트
+    base_url: https://staging.example.com
+    login:
+      url: /login
+      id: your-id
+      pw: your-password

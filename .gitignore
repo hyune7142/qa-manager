@@ -1,0 +1,25 @@
+# 로그인 정보 등 민감정보 — 절대 깃에 올리지 않음
+.env
+
+# registry/apps.yaml 은 "기본 템플릿"으로 커밋된다.
+# 사용자가 실제 로그인 정보로 수정해도 올라가지 않도록,
+# /qa-init 이 `git update-index --skip-worktree registry/apps.yaml` 로 수정 무시 처리한다.
+
+# QA 실행 결과물 (스크린샷/데이터 포함 가능) — 폴더는 유지, 내용만 무시
+test/reports/*
+!test/reports/.gitkeep
+
+# 녹화 원본(raw) — 타이핑한 비밀번호가 평문으로 남으므로 절대 커밋 금지
+test/specs/*/_recorded/
+
+# Playwright MCP 세션 부산물 (페이지 스냅샷에 실제 데이터가 담길 수 있음)
+.playwright-mcp/
+
+# 로컬 개인 설정 (권한 허용 목록 등)
+.claude/settings.local.json
+
+# Playwright / node 부산물
+node_modules/
+.playwright/
+playwright-report/
+test-results/
